@@ -35,7 +35,7 @@ render = [
     "weasyprint==70.0",
     "pymupdf==1.28.2",
     "pillow==13.0.0",
-    "markdown==3.11.3",
+    "markdown==3.11.4",
     "nh3==0.3.8",
 ]
 voice = ["openai-whisper==20250625"]
